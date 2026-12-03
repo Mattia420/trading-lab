@@ -163,6 +163,10 @@
   {
    "date": "2026-12-02",
    "value": 92.69
+  },
+  {
+   "date": "2026-12-03",
+   "value": 92.87
   }
  ],
  "trades": [
@@ -229,14 +233,15 @@
  },
  "meta": {
   "capital": 100,
-  "last_signal_month": "2026-11",
-  "last_run": "2026-12-02",
+  "last_signal_month": "2026-12",
+  "last_run": "2026-12-03",
   "in_trend": {
    "XSPX.MI": true,
    "EXUS.MI": true,
    "SEGA.MI": false,
    "IWDP.MI": true,
    "CMOD.MI": true
-  }
+  },
+  "pending": []
  }
 }

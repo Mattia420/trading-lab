@@ -195,6 +195,10 @@
   {
    "date": "2026-12-15",
    "value": 90.16
+  },
+  {
+   "date": "2026-12-17",
+   "value": 91.52
   }
  ],
  "trades": [
@@ -262,7 +266,7 @@
  "meta": {
   "capital": 100,
   "last_signal_month": "2026-12",
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-17",
   "in_trend": {
    "XSPX.MI": true,
    "EXUS.MI": true,
